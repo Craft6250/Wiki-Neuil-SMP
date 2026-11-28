@@ -48,6 +48,13 @@
       "title": "Modérateur",
       "category": "support",
       "description": ""
+    },
+    {
+      "path": "main/test",
+      "title": "Test",
+      "category": "main",
+      "description": "",
+      "protected": true
     }
   ],
   "templates": [],
