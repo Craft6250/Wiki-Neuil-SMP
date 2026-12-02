@@ -3,7 +3,7 @@ title: Crédits
 description: 
 category: main
 image: 
-edited: 2026-11-22T16:22:46.388Z
+edited: 2026-12-02T18:27:40.761Z
 author: Craft
 back: 
 infobox:
@@ -40,7 +40,7 @@ history:
             <strong class="credit-name">Craft</strong>
             <span class="badge">Fondateur</span>
           </div>
-          <p class="credit-desc">Fondateur, Editeur Wiki, Dev Minecraft & Vorium Studi</p>
+          <p class="credit-desc">Fondateur, Editeur Wiki, Dev Minecraft & Vorium Studio</p>
         </div>
       </div>
     </div>
@@ -81,4 +81,36 @@ history:
     </div>
   </section>
 
+
+<section class="credits-box" style="--box-accent: #2563eb;">
+    <div class="credits-header">
+      <h2 class="credits-title">Testeur & Wiki</h2>
+      <p class="credits-subtitle">Équipes de modération et d'assistance.</p>
+    </div>
+    <div class="credits-list">
+      <div class="credit-person" style="--box-accent: #25B6EB;">
+        <img class="credit-avatar" src="https://imgg.fr/r/D5W5YPOy.png" alt="[...]">
+        <div class="credit-info">
+          <div class="credit-top">
+            <strong class="credit-name">[...]</strong>
+            <span class="badge">Testeur</span>
+          </div>
+          <p class="credit-desc">Testeur Minecraft</p>
+        </div>
+      </div>
+    </div>
+    <hr>
+    <div class="credits-list">
+      <div class="credit-person" style="--box-accent: #CCC923;">
+        <img class="credit-avatar" src="https://imgg.fr/r/D5W5YPOy.png" alt="[...]">
+        <div class="credit-info">
+          <div class="credit-top">
+            <strong class="credit-name">[...]</strong>
+            <span class="badge">Wiki Editor</span>
+          </div>
+          <p class="credit-desc">Editeur du Wiki</p>
+        </div>
+      </div>
+    </div>
+  </section>
 </div>
