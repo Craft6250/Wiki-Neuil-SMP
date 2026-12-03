@@ -49,6 +49,13 @@
       "category": "main",
       "description": "",
       "protected": true
+    },
+    {
+      "path": "main/pays",
+      "title": "Pays",
+      "category": "main",
+      "description": "",
+      "protected": true
     }
   ],
   "templates": [],
