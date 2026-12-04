@@ -3,7 +3,7 @@ title: Crédits
 description: 
 category: main
 image: 
-edited: 2026-12-02T18:27:40.761Z
+edited: 2026-12-04T22:06:58.279Z
 author: Craft
 back: 
 infobox:
@@ -89,10 +89,10 @@ history:
     </div>
     <div class="credits-list">
       <div class="credit-person" style="--box-accent: #25B6EB;">
-        <img class="credit-avatar" src="https://imgg.fr/r/D5W5YPOy.png" alt="[...]">
+        <img class="credit-avatar" src="https://imgg.fr/r/7WVVJ5SA.jpg" alt="[...]">
         <div class="credit-info">
           <div class="credit-top">
-            <strong class="credit-name">[...]</strong>
+            <strong class="credit-name">Dactracte</strong>
             <span class="badge">Testeur</span>
           </div>
           <p class="credit-desc">Testeur Minecraft</p>
